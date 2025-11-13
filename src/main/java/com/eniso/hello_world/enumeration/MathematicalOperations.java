@@ -5,20 +5,35 @@
  */
 package com.eniso.hello_world.enumeration;
 
+
 /**
  *
  * @author Houssem
  */
 public enum MathematicalOperations {
+    /** Addition operation. */
     ADDITION("Addition"),
+    /** Subtraction operation. */
     SUBTRACTION("Subtraction"),
+    /** Multiplication operation. */
     MULTIPLICATION("Multiplication"),
+    /** Division operation. */
     DIVISION("Division");
-    private String label;
 
-    private MathematicalOperations(String label) {
-        this.label = label;
+    /** operation label. */
+    private final String label;
+
+    /**
+     * @param labelValue enum label
+     */
+
+    MathematicalOperations(final String labelValue) {
+        this.label = labelValue;
     }
+
+    /**
+     * @return label enum label
+     */
 
     public String getLabel() {
         return label;
